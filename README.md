@@ -1,6 +1,6 @@
 # Stamilevo: Chess
 
-**Your mind, one move ahead.**
+**The art of thinking ahead.**
 
 A personal chess game, training and scorekeeping application by Salim El Khoury, part of the Stamilevo family.
 
